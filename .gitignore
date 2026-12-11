@@ -29,3 +29,19 @@ fp-info-cache
 # For FreeCAD files
 *.FCStd1
 *.dxf~
+
+# --- KiCad / FreeCAD local, lock and backup files (added 2026-12-11) ---
+# KiCad local view settings (keep *.kicad_pro: it is the project file)
+# KiCad local history, backups, caches, autosaves, locks
+.history/
+.history
+*-backups/
+*.lck
+\#auto_saved_files\#
+rescue-backup/
+*-bak
+# FreeCAD backups
+*.FCBak
+# LibreOffice / office lock files
+.~lock.*#
+~$*
